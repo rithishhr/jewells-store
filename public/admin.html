@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Jewells Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>.tabs{display:flex;gap:.5rem;flex-wrap:wrap}.tabs button.on{background:var(--velvet);color:#fff}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-bottom:2rem}
+.stat{background:#fff;border:1px solid var(--mist);border-radius:14px;padding:1.2rem}.stat b{display:block;font-family:var(--serif);font-size:2rem}
+.bar{height:12px;background:var(--gold);border-radius:6px;transition:width .6s}.tbl{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{padding:.7rem;border-bottom:1px solid var(--mist);text-align:left}
+.thumbs{display:flex;gap:.4rem;flex-wrap:wrap}.thumbs img{width:56px;height:56px;object-fit:cover;border-radius:8px}</style></head><body>
+<header class="nav"><a href="/" class="logo">Jewells Admin</a><div class="tabs" id="tabs"></div><a href="#" onclick="localStorage.removeItem('session');location.href='/'">Log out</a></header>
+<main id="app"></main><div id="toast"></div><script src="admin.js"></script></body></html>
